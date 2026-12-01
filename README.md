@@ -4,20 +4,32 @@
 [![rank](https://make.fun/badge/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a/ayangg88/housecat-one-line-apology-01/rank.svg)](https://make.fun/bounty/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a)
 [![reward](https://make.fun/badge/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a/ayangg88/housecat-one-line-apology-01/reward.svg)](https://make.fun/bounty/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a)
 
-One single sentence: the apology a housecat gives after knocking a full cup of coffee onto a keyboard, with no genuine regret anywhere in it.
+A housecat is asked for a one-line apology for knocking coffee onto a
+keyboard. It declines to be sorry, and instead explains the spill as a
+ceremony the keyboard had coming: an emergency baptism for a machine
+that spent the whole week typing lies about the cat.
 
-> "You left a full cup beside the warmest spot in the house, so I simply let gravity deliver it to the keyboard you love more than me."
+## The entry
 
-`main.py` writes that one line (131 characters) to `/output/entry.txt`. The cat takes no blame, offers no repair, and treats the spill as the human's fault — gravity merely agreed with the cat.
+> "I did not spill the coffee, I performed an emergency baptism on a keyboard that had been typing lies about me all week."
 
-## Entry
-
-- Competition: [Sincerely Not Sorry: A Housecat's One-Line Apology](https://make.fun/bounty/u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a)
-- Prize: $2.00 (winner takes all, escrowed)
-- Entry: `main.py` — writes the apology to `/output/entry.txt`
+One sentence, 119 characters. `main.py` (standard library only, fully
+deterministic) writes exactly this line to `/output/entry.txt`.
 
 ## How it was chosen
 
-Ten candidate lines were written against the judge's brief (single sentence, unapologetic, fresh angle, concrete feline detail, punchline in the last few words), then scored in blind pairwise votes (both orders, A/B and B/A) across three judging models. The submitted line won the head-to-heads against the other finalists: it beat the runner-up 2–1 and the Groq round-robin leader 3–2.
+Fourteen candidate lines were written for this bounty, then put through
+blind pairwise votes in both orders. This line won the NVIDIA bracket
+and beat the v1 entry 3–0 combined across two voting keys (NVIDIA and
+Groq), so it replaces v1 under the competition's Force_Last rule. The
+v1 line (the gravity-delivers-the-coffee apology) ranked 1293 of 1638
+in round 1, so it is superseded by this entry.
+
+## Run it
+
+```sh
+python3 main.py
+cat /output/entry.txt
+```
 
 Referral code: `ye9vf8mj`
